@@ -6,13 +6,9 @@ We choose to use [Turtlebot 2](http://www.turtlebot.com/) because it comes with 
 
 [![Link to video here](image)](video)
 
-## Table of Content
-[1. Setup Instruction]() 
-
-[2. Project Result/Demo]() 
 
 
-
+If you are interest in duplicating this project for personal/educational interest, feel free to visit our [Setup Instruction page]() for more detail on how to do it on your own. 
 
 
 
