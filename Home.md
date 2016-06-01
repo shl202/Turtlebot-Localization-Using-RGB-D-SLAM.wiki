@@ -5,15 +5,12 @@ This project aims to provide ecologists a detection mechanism that could be moun
 [![Link to video here](image)](video)
 
 ## Table of Content
-[1. Project Approach](https://github.com/shl202/BirdNest/wiki/Project-Approach) 
+[1. Project Overview]()
 
-[2. Objective & Milestones](https://github.com/shl202/BirdNest/wiki/Objective-&-Milestones) 
+[2. Setup Instruction]() 
 
-[3. Constraints and Risks](https://github.com/shl202/BirdNest/wiki/Constraints-and-Risks)
+[3. Project Result/Demo]() 
 
-[4. Project Schedule](https://github.com/shl202/BirdNest/wiki/Project-Schedule) 
-
-[5. Updates](https://github.com/shl202/BirdNest/wiki/Updates)
 
 
 
