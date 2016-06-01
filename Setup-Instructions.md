@@ -17,5 +17,3 @@ To install Openni to launch rgbdslam with UI:
  * Installation from commandline: 
   ```$ sudo apt-get install ros-indigo-openni-launch```
  * Package summary [link](http://wiki.ros.org/openni_launch):
-
-To [run rgbdslam with bagfiles/Kinect](https://bitbucket.org/cse145237d3dreconstruction/3d-reconstruction/wiki/Run%20Instruction%20for%20Kinect)
