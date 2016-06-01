@@ -8,7 +8,7 @@ We choose to use [Turtlebot 2](http://www.turtlebot.com/) because it comes with 
 
 
 
-If you are interest in duplicating this project for personal/educational interest, feel free to visit our [Setup Instruction page]() for more detail on how to do it on your own. 
+If you are interest in duplicating this project for personal/educational reason, Please feel free to visit our [Setup Instruction page]() for more detail on how to do it on your own. 
 
 
 
