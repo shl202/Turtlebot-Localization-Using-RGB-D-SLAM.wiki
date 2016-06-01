@@ -4,6 +4,8 @@
 
 
 # Setup Instructions:
+(Disclaimer: Don't be deceived by how short this set up guide is! Most of the hyperlinks in this guide links to a complete guide to setup a specific parts needed for this project. It will take several hours to setup up everything properly!) 
+
 Install [ROS indigo](http://wiki.ros.org/indigo/Installation/Ubuntu), which is a opensource robotics frame work that we are using.
 
 
