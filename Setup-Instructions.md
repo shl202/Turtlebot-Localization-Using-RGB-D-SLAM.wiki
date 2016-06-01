@@ -9,7 +9,7 @@ Follow instructions [here](http://wiki.ros.org/Robots/TurtleBot) to setup the Tu
 
 Follow the instructions on the [rgbdslam v2 github page](https://github.com/felixendres/rgbdslam_v2) (for ROS indigo + ubuntu 14.04) to set up RGB-D SLAM algorithm for mapping.
 
-Install OpenCV 2.4.12. (Note: ROS indigo uses OpenCV2 by default), because it is a dependency for RGB-D SLAM. 
+Install OpenCV 2.4.12. (Note: ROS indigo uses OpenCV2 by default), because OpenCV is a dependency for RGB-D SLAM. 
 
  * [Installation instruction](http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html)  
  * Download link for [OpenCV 2.4.12](http://opencv.org/downloads.html)  
