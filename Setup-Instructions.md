@@ -5,7 +5,7 @@
 # Setup Instructions:
 Install [ROS indigo](http://wiki.ros.org/indigo/Installation/Ubuntu), which is a opensource robotics frame work that we are using.
 
-Follow instructions for [TurtleBot Setup](http://wiki.ros.org/Robots/TurtleBot).
+Follow instructions [here](http://wiki.ros.org/Robots/TurtleBot) to setup the TurtleBot.
 
 Follow the instructions on the [rgbdslam v2 github page](https://github.com/felixendres/rgbdslam_v2) (for ROS indigo + ubuntu 14.04) to set up RGB-D SLAM algorithm for mapping.
 
