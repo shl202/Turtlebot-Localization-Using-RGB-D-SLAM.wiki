@@ -3,16 +3,18 @@
 * [Ubuntu 14.04](http://releases.ubuntu.com/14.04/)
 
 # Setup Instructions:
-Follow the instructions on the [rgbdslam v2 github page](https://github.com/felixendres/rgbdslam_v2) (for ROS indigo + ubuntu 14.04) 
+Install [ROS indigo](http://wiki.ros.org/indigo/Installation/Ubuntu), which is a opensource robotics frame work that we are using.
 
-To install [ROS indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
+Follow instructions for [TurtleBot Setup](http://wiki.ros.org/Robots/TurtleBot).
 
-To install OpenCV 2.4.12. (Note: ROS indigo uses OpenCV2 by default)  
+Follow the instructions on the [rgbdslam v2 github page](https://github.com/felixendres/rgbdslam_v2) (for ROS indigo + ubuntu 14.04) to set up RGB-D SLAM algorithm for mapping.
+
+Install OpenCV 2.4.12. (Note: ROS indigo uses OpenCV2 by default), because it is a dependency for RGB-D SLAM. 
 
  * [Installation instruction](http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html)  
  * Download link for [OpenCV 2.4.12](http://opencv.org/downloads.html)  
 
-To install Openni to launch rgbdslam with UI:
+(Optional) Install Openni to launch rgbdslam with UI:
 
  * Installation from commandline: 
   ```$ sudo apt-get install ros-indigo-openni-launch```
