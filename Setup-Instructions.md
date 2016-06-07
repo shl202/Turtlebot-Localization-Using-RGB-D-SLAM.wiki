@@ -30,5 +30,7 @@ Install OpenCV 2.4.12. (Note: ROS indigo uses OpenCV2 by default), because OpenC
  * [Network Setup](http://wiki.ros.org/ROS/NetworkSetup)
  * For example, if your IP address is 10.0.0.1, then you will need to use the following commands:
   ```$ export ROS_IP=10.0.0.1``` 
+
   ```$ export ROS_HOSTNAME=10.0.0.1``` 
+
   ```$ export ROS_MASTER_URI=http://10.0.0.1:11311``` 
