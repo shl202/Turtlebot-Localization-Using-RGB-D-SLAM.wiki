@@ -10,7 +10,7 @@ In our setup, we use a TurtleBot 2, an laptop to run RGB-D SLAM and send velocit
 
 
 # Setup Instructions:
-<sub>(*Disclaimer: Don't be deceived by how short this set up guide is! Most of the hyperlinks in this guide links to a complete guide to setup a specific part needed for this project. It will take several hours to setup up everything properly!)</sub>
+<sub>(*Disclaimer: Don't be deceived by how short this set up guide is! Most of the hyperlinks in this guide links to a complete guide to setup a specific part needed for this project. It will take several hours to setup up everything properly! OpenNi is great tool to visualize RGB-D SLAM, and network setup can gives remote access to the Turtlebot base. They are nice features to have but neither are necessary for RGB-D SLAM to work with a TurtleBot.)</sub>
 
 Install [ROS indigo](http://wiki.ros.org/indigo/Installation/Ubuntu), which is a opensource robotics frame work that we are using.
 
