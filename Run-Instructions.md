@@ -8,6 +8,6 @@
 
 ### (Optional) Remote Control using Teleop App
  * Enter URI of the master on the app.
- * Relay messages from the topic "/cmd_vel" to "/cmd_vel_mux/input/teleop"
+ * Relay messages from the topic "/cmd_vel" to "/cmd_vel_mux/input/teleop" <br>
   ```$ rosrun topic_tools relay /cmd_vel /cmd_vel_mux/input/teleop ```
    
