@@ -1,7 +1,7 @@
 # Setup
 In our setup, we use a TurtleBot 2, an laptop to run RGB-D SLAM and send velocity commands, and an android phone as an joystick to send teleop commands to the laptop to move the TurtleBot remotely. Here's a simple diagram of our setup.
 
-![Setup Diagram](setup.jpg)
+![Setup Diagram](https://github.com/shl202/Turtlebot-Localization-Using-RGB-D-SLAM/wiki/Setup)
 
 # Requirements
 * [Turtlebot 2](http://www.turtlebot.com/)
