@@ -1,3 +1,8 @@
+# Setup
+In our setup, we use a TurtleBot 2, an laptop to run RGB-D SLAM and send velocity commands, and an android phone as an joystick to send teleop commands to the laptop to move the TurtleBot remotely. Here's a simple diagram of our setup.
+
+![Setup Diagram](setup.jpg)
+
 # Requirements
 * [Turtlebot 2](http://www.turtlebot.com/)
 * [Ubuntu 14.04](http://releases.ubuntu.com/14.04/)
@@ -32,3 +37,4 @@ Optional) Install Openni to launch rgbdslam with UI:
   ```$ export ROS_IP=10.0.0.1``` <br>
   ```$ export ROS_HOSTNAME=10.0.0.1``` <br>
   ```$ export ROS_MASTER_URI=http://10.0.0.1:11311``` 
+ * [Teleop App](https://play.google.com/store/apps/details?id=com.github.rosjava.android_apps.teleop.indigo&hl=en)
