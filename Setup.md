@@ -6,6 +6,7 @@ In our setup, we use a TurtleBot 2, an laptop to run RGB-D SLAM and send velocit
 # Requirements
 * [Turtlebot 2](http://www.turtlebot.com/)
 * [Ubuntu 14.04](http://releases.ubuntu.com/14.04/)
+* Android phone (Optional)
 
 
 # Setup Instructions:
