@@ -8,7 +8,7 @@ We choose to use [Turtlebot 2](http://www.turtlebot.com/) because it comes with 
 
 
 
-If you are interest in duplicating this project for personal/educational reason, Please feel free to visit our [Setup Instruction page](https://github.com/shl202/Turtlebot-Localization-Using-RGB-D-SLAM/wiki/Setup-Instructions) for more detail on how to do it on your own. 
+If you are interest in duplicating this project for personal/educational reason, Please feel free to visit our [Setup page](https://github.com/shl202/Turtlebot-Localization-Using-RGB-D-SLAM/wiki/Setup-Instructions) for more detail on how to do it on your own. 
 
 
 
