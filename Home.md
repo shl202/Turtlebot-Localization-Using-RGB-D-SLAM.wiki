@@ -1,4 +1,4 @@
-#Welcome to the Turtlebot-Localization-Using-RGB-D-SLAM wiki!
+#Welcome to the Turtlebot-Localization-Using-RGB-D-SLAM Wiki!
 
 This project aims localize a TurtleBot using RGB-D SLAM. In other words, we want to help a robot understand it's position relative to it's environment using camera and depth sensor. 
 
