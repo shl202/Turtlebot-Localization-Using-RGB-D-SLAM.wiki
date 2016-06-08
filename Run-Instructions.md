@@ -7,6 +7,6 @@
   ```$ launch_rgbdslam [bagfile_name] [duration] ```
 
 ### (Optional) Remote Control using Teleop App
-  Enter URI of the master on the app.
-  Relay messages from the topic /veL_cmd to /???
+ * Enter URI of the master on the app.
+ * Relay messages from the topic /veL_cmd to /???
    
