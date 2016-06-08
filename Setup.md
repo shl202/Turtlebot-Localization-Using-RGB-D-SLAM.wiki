@@ -26,7 +26,7 @@ Install OpenCV 2.4.12. (Note: ROS indigo uses OpenCV2 by default), because OpenC
  * Download link for [OpenCV 2.4.12](http://opencv.org/downloads.html)  
 
 
-Optional) Install Openni to launch rgbdslam with UI: 
+(Optional) Install Openni to launch rgbdslam with UI: 
  * Installation from commandline: 
   ```$ sudo apt-get install ros-indigo-openni-launch```
  * Package summary: [link](http://wiki.ros.org/openni_launch)
