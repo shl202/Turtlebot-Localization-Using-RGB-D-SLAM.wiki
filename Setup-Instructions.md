@@ -20,15 +20,15 @@ Install OpenCV 2.4.12. (Note: ROS indigo uses OpenCV2 by default), because OpenC
  * Download link for [OpenCV 2.4.12](http://opencv.org/downloads.html)  
 
 
-(Optional) Install Openni to launch rgbdslam with UI:
+Optional) Install Openni to launch rgbdslam with UI: 
  * Installation from commandline: 
   ```$ sudo apt-get install ros-indigo-openni-launch```
- * Package summary [link](http://wiki.ros.org/openni_launch):
+ * Package summary: [link](http://wiki.ros.org/openni_launch)
 
 
-(Optional) Network Setup for remote control:
-* [Network Setup](http://wiki.ros.org/ROS/NetworkSetup)
-* For example, if your IP address is 10.0.0.1, then you will need to use the following commands:
+(Optional) Network Setup for remote control: 
+ * [Network Setup](http://wiki.ros.org/ROS/NetworkSetup)
+ * For example, if your IP address is 10.0.0.1, then you will need to use the following commands:
   ```$ export ROS_IP=10.0.0.1``` <br>
   ```$ export ROS_HOSTNAME=10.0.0.1``` <br>
   ```$ export ROS_MASTER_URI=http://10.0.0.1:11311``` 
