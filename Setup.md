@@ -1,4 +1,3 @@
-# Setup
 In our setup, we use a TurtleBot 2, an laptop to run RGB-D SLAM and send velocity commands, and an android phone as an joystick to send teleop commands to the laptop to move the TurtleBot remotely. Here's a simple diagram of our setup.
 
 ![Setup Diagram](https://github.com/shl202/Turtlebot-Localization-Using-RGB-D-SLAM/blob/master/setup.PNG)
@@ -39,3 +38,6 @@ Install OpenCV 2.4.12. (Note: ROS indigo uses OpenCV2 by default), because OpenC
   ```$ export ROS_HOSTNAME=10.0.0.1``` <br>
   ```$ export ROS_MASTER_URI=http://10.0.0.1:11311``` 
  * [Teleop App](https://play.google.com/store/apps/details?id=com.github.rosjava.android_apps.teleop.indigo&hl=en)
+
+
+# Congratulation for coming this far, now [show time]()! (aka run instructions) 
